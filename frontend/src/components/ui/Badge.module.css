@@ -1,0 +1,63 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sport {
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.pro {
+  background-color: var(--pro-blue-light);
+  color: var(--pro-blue);
+  border: 1px solid rgba(0, 121, 240, 0.2);
+}
+
+.live {
+  background-color: var(--danger-red-light);
+  color: var(--danger-red);
+  border: 1px solid rgba(229, 62, 62, 0.2);
+  gap: var(--space-2);
+}
+
+.pulse {
+  width: 6px;
+  height: 6px;
+  background-color: var(--danger-red);
+  border-radius: 50%;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.pickType {
+  background-color: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.win {
+  background-color: var(--action-green-light);
+  color: var(--action-green);
+}
+
+.loss {
+  background-color: var(--danger-red-light);
+  color: var(--danger-red);
+}
+
+.pending {
+  background-color: var(--surface-active);
+  color: var(--text-secondary);
+}
+
+.trending {
+  background-color: var(--accent-yellow-light);
+  color: var(--accent-yellow);
+}

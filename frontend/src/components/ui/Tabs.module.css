@@ -1,0 +1,52 @@
+.container {
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+}
+
+.container::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.nav {
+  display: flex;
+  min-width: max-content;
+  gap: var(--space-6);
+  padding: 0 var(--space-4);
+}
+
+.tab {
+  position: relative;
+  padding: var(--space-4) 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: nowrap;
+  outline: none;
+}
+
+.tab:focus-visible {
+  color: var(--action-green);
+}
+
+.active {
+  color: var(--action-green);
+}
+
+.inactive {
+  color: var(--text-secondary);
+}
+
+.inactive:hover {
+  color: var(--text-primary);
+}
+
+.indicator {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--action-green);
+  border-radius: 2px 2px 0 0;
+  animation: slideUp 0.2s ease;
+}
